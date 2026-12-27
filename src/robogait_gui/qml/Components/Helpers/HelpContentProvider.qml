@@ -5,7 +5,7 @@ QtObject {
     function mainMenuMessage() {
         return qsTr(
             "<h2>Objetivo de la aplicación</h2>"
-            + "<p>Esta aplicación permite controlar el robot <b>ROBOGait</b> y realizar pruebas de la marcha humana para la evaluación de la movilidad.<br>"
+            + "<p>Esta aplicación permite controlar el robot <b>RoboMesh</b> y realizar pruebas de la marcha humana para la evaluación de la movilidad.<br>"
             + "Su uso facilita la detección de posibles alteraciones en la marcha y contribuye al diagnóstico clínico.</p>"
             + "<h2>Cómo empezar</h2>"
             + "<ol>"
