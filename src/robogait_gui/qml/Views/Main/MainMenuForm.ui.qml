@@ -214,7 +214,7 @@ Item {
             id: explain
             width: Math.min(900, parent.width * 0.9)
             color: AppTheme.mainMenu.textPrimary
-            text: qsTr("Bienvenido a la aplicación de ROBOGait. Para comenzar, seleccione un mapa y un paciente. Puede acceder al control manual desde esta pantalla. Para más detalles, presione el botón de información.")
+            text: qsTr("Bienvenido a la aplicación de RoboMesh. Para comenzar, seleccione un mapa y un paciente. Puede acceder al control manual desde esta pantalla. Para más detalles, presione el botón de información.")
             wrapMode: Text.Wrap
             font.pixelSize: 22
             horizontalAlignment: Text.AlignHCenter
